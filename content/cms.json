@@ -229,12 +229,12 @@
         "city": "Islamabad",
         "country_code": "PK",
         "email": "aatiqaaslam14@gmail.com",
-        "phone_display": "0315-5299918",
-        "phone_intl": "+92-315-5299918",
+        "phone_display": "",
+        "phone_intl": "",
         "website": "https://aatiqaaslam.com/",
         "working_mode": "Remote · Worldwide",
         "profile_media_id": null,
-        "updated_at": "2026-09-24 22:23:07"
+        "updated_at": "2026-11-11 00:08:30"
       }
     ],
     "site_settings": [
@@ -1242,6 +1242,14 @@
         "title": "Imported existing portfolio content",
         "action": "seeded",
         "created_at": "2026-09-24 22:23:07"
+      },
+      {
+        "id": 2,
+        "entity": "profile",
+        "entity_id": 1,
+        "title": "Aatiqa Aslam",
+        "action": "updated",
+        "created_at": "2026-11-11 00:08:30"
       }
     ]
   }
