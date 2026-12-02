@@ -212,6 +212,21 @@
         "is_original": 1,
         "created_at": "2026-09-24 22:23:07",
         "updated_at": "2026-09-24 22:23:07"
+      },
+      {
+        "id": 15,
+        "url": "uploads/screenshot-20261128-041659-7581e3fe91.png",
+        "original_name": "Screenshot_20261128-041659.png",
+        "mime_type": "image/png",
+        "kind": "image",
+        "size": 552057,
+        "width": 687,
+        "height": 771,
+        "hash": "7581e3fe91584c3ce2b7d221f81e2b259260f714a9c05775a9944be98f6b06eb",
+        "alt_text": "",
+        "is_original": 0,
+        "created_at": "2026-12-02 16:59:30",
+        "updated_at": "2026-12-02 16:59:30"
       }
     ],
     "profile": [
@@ -1266,6 +1281,14 @@
         "title": "UI/UX Design",
         "action": "created",
         "created_at": "2026-12-02 16:21:05"
+      },
+      {
+        "id": 4,
+        "entity": "media",
+        "entity_id": 15,
+        "title": "Screenshot_20261128-041659.png",
+        "action": "uploaded",
+        "created_at": "2026-12-02 16:59:30"
       }
     ]
   }
