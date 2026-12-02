@@ -1346,6 +1346,31 @@
         "sort_order": 14,
         "created_at": "2026-12-02 19:12:54",
         "updated_at": "2026-12-02 19:13:19"
+      },
+      {
+        "id": 16,
+        "title": "Travel Booking — Trip & Destination Booking App",
+        "slug": "travel-booking-trip-destination-booking-app",
+        "short_description": "Solo UI/UX design for a travel booking app: sign-up, destination discovery, search with filters and trip details with one-tap booking.",
+        "full_description": "Travel Booking is a mobile app for discovering destinations and booking complete trips in a few taps. I designed the app on my own in Figma during my internship at Grape Technologies. The design takes the user from a splash screen and onboarding to a quick sign-up with Google, Apple or email, then to a home screen with destination search, a featured trip offer and popular destinations. Search results can be filtered by flights, hotels or packages and show each trip's photo, rating, reviews and price per person, and the trip details screen shows what's included (flight, hotel, meals and travel insurance) with a clear Book Now button. I used a bright sky-blue palette that feels fresh and holiday-like, large landmark photography to inspire the user, and rounded cards and buttons to keep every step simple and friendly.",
+        "category_id": 5,
+        "client": "Grape Technologies (PVT.) LTD.",
+        "project_date": "2026-10",
+        "project_url": "",
+        "github_url": "",
+        "behance_url": "",
+        "dribbble_url": "",
+        "tags": "[\"Mobile App\",\"UI/UX\",\"Travel App\",\"Booking Flow\"]",
+        "tools": "[\"Figma\"]",
+        "thumbnail_media_id": 35,
+        "main_media_id": 35,
+        "featured_media_id": 36,
+        "image_alt": "Travel Booking app splash screen with a plane flying over world landmarks on a globe, next to the onboarding screen",
+        "is_featured": 0,
+        "status": "published",
+        "sort_order": 15,
+        "created_at": "2026-12-02 19:23:11",
+        "updated_at": "2026-12-02 19:23:11"
       }
     ],
     "project_images": [
@@ -1523,6 +1548,13 @@
         "media_id": 34,
         "caption": "",
         "sort_order": 6
+      },
+      {
+        "id": 48,
+        "project_id": 16,
+        "media_id": 37,
+        "caption": "",
+        "sort_order": 0
       }
     ],
     "process_steps": [
@@ -2017,6 +2049,14 @@
         "title": "Screenshot_20261128-130642.png",
         "action": "uploaded",
         "created_at": "2026-12-02 19:23:03"
+      },
+      {
+        "id": 34,
+        "entity": "projects",
+        "entity_id": 16,
+        "title": "Travel Booking — Trip & Destination Booking App",
+        "action": "created",
+        "created_at": "2026-12-02 19:23:11"
       }
     ]
   }
