@@ -1370,7 +1370,7 @@
         "status": "published",
         "sort_order": 15,
         "created_at": "2026-12-02 19:23:11",
-        "updated_at": "2026-12-02 19:23:11"
+        "updated_at": "2026-12-02 19:23:17"
       }
     ],
     "project_images": [
@@ -1550,7 +1550,7 @@
         "sort_order": 6
       },
       {
-        "id": 48,
+        "id": 49,
         "project_id": 16,
         "media_id": 37,
         "caption": "",
@@ -2057,6 +2057,14 @@
         "title": "Travel Booking — Trip & Destination Booking App",
         "action": "created",
         "created_at": "2026-12-02 19:23:11"
+      },
+      {
+        "id": 35,
+        "entity": "projects",
+        "entity_id": 16,
+        "title": "Travel Booking — Trip & Destination Booking App",
+        "action": "updated",
+        "created_at": "2026-12-02 19:23:17"
       }
     ]
   }
