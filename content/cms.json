@@ -1277,7 +1277,7 @@
         "title": "Max Zoom: Zoom Camera & AI Photo Enhancer App",
         "slug": "max-zoom-zoom-camera-ai-photo-enhancer-app",
         "short_description": "UI/UX design for an Android zoom camera and AI photo enhancer app: onboarding, camera, AI tools and the premium upgrade.",
-        "full_description": "Max Zoom is an Android camera app that zooms far past the normal camera limit, enhances blurry photos with AI and removes backgrounds in one tap. I designed its interface in Figma during my internship at Grape Technologies, covering the full journey from first launch to the premium upgrade.\n\nWhat I designed\n\nSplash screen and a 3-step onboarding introducing the core features: zoom, enhance and background removal\nCamera in photo and video modes: zoom presets from 0.5x to 50x plus a zoom slider, flash, timer, format picker, video quality and frame rate settings, and live filters\nEnhance Photo and Remove Background flows: upload, preview, then process\nTwo premium screens: a Basic vs Premium feature comparison and a focused enhancement offer with a free trial\nSettings, a 12-language picker and a photo-access permission prompt\nDesign approach\n\nA dark theme so photos and the camera preview stand out, with one purple accent for every main action\nA gold crown marks every Premium feature the same way throughout the app\nBefore/after sliders in onboarding show the result instead of describing it\nEvery core feature works for free with ads, and the upgrade option sits right next to the action.",
+        "full_description": "Max Zoom is an Android camera app that zooms far past the normal camera limit, enhances blurry photos with AI and removes backgrounds in one tap. I designed the complete app on my own in Figma during my internship at Grape Technologies, from the user flows and screen layouts to the reusable components and every screen state. This covered the splash screen and a 3-step onboarding, the camera in photo and video modes (zoom from 0.5x to 50x with a zoom slider, flash, timer, file format, video quality and live filters), the Enhance Photo and Remove Background flows, two premium upgrade screens, settings, a 12-language picker and the photo-access prompt. I chose a dark theme so photos and the camera preview stand out, used one purple accent for every main action, and marked every Premium feature with the same gold crown. In onboarding, before/after sliders show the result instead of describing it. Every core feature stays free with ads, and the upgrade option sits right next to the action.",
         "category_id": 5,
         "client": "Grape Technologies (PVT.) LTD.",
         "project_date": "2026-11",
@@ -1295,7 +1295,7 @@
         "status": "published",
         "sort_order": 12,
         "created_at": "2026-12-02 17:04:38",
-        "updated_at": "2026-12-02 17:06:22"
+        "updated_at": "2026-12-02 19:33:11"
       },
       {
         "id": 14,
@@ -1459,41 +1459,6 @@
         "sort_order": 0
       },
       {
-        "id": 28,
-        "project_id": 13,
-        "media_id": 18,
-        "caption": "",
-        "sort_order": 0
-      },
-      {
-        "id": 29,
-        "project_id": 13,
-        "media_id": 19,
-        "caption": "",
-        "sort_order": 1
-      },
-      {
-        "id": 30,
-        "project_id": 13,
-        "media_id": 20,
-        "caption": "",
-        "sort_order": 2
-      },
-      {
-        "id": 31,
-        "project_id": 13,
-        "media_id": 21,
-        "caption": "",
-        "sort_order": 3
-      },
-      {
-        "id": 32,
-        "project_id": 13,
-        "media_id": 22,
-        "caption": "",
-        "sort_order": 4
-      },
-      {
         "id": 33,
         "project_id": 14,
         "media_id": 25,
@@ -1555,6 +1520,41 @@
         "media_id": 37,
         "caption": "",
         "sort_order": 0
+      },
+      {
+        "id": 50,
+        "project_id": 13,
+        "media_id": 18,
+        "caption": "",
+        "sort_order": 0
+      },
+      {
+        "id": 51,
+        "project_id": 13,
+        "media_id": 19,
+        "caption": "",
+        "sort_order": 1
+      },
+      {
+        "id": 52,
+        "project_id": 13,
+        "media_id": 20,
+        "caption": "",
+        "sort_order": 2
+      },
+      {
+        "id": 53,
+        "project_id": 13,
+        "media_id": 21,
+        "caption": "",
+        "sort_order": 3
+      },
+      {
+        "id": 54,
+        "project_id": 13,
+        "media_id": 22,
+        "caption": "",
+        "sort_order": 4
       }
     ],
     "process_steps": [
@@ -2065,6 +2065,14 @@
         "title": "Travel Booking — Trip & Destination Booking App",
         "action": "updated",
         "created_at": "2026-12-02 19:23:17"
+      },
+      {
+        "id": 36,
+        "entity": "projects",
+        "entity_id": 13,
+        "title": "Max Zoom: Zoom Camera & AI Photo Enhancer App",
+        "action": "updated",
+        "created_at": "2026-12-02 19:33:11"
       }
     ]
   }
