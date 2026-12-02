@@ -377,6 +377,21 @@
         "is_original": 0,
         "created_at": "2026-12-02 18:57:50",
         "updated_at": "2026-12-02 18:57:50"
+      },
+      {
+        "id": 26,
+        "url": "uploads/screenshot-20261128-133522-382bf826d1.png",
+        "original_name": "Screenshot_20261128-133522.png",
+        "mime_type": "image/png",
+        "kind": "image",
+        "size": 394424,
+        "width": 720,
+        "height": 757,
+        "hash": "382bf826d157e983db6d4595643be8765e9ae96f1a2a1c3408a258b1e08b82d5",
+        "alt_text": "",
+        "is_original": 0,
+        "created_at": "2026-12-02 19:06:58",
+        "updated_at": "2026-12-02 19:06:58"
       }
     ],
     "profile": [
@@ -1651,6 +1666,14 @@
         "title": "Fitness Trainer — Workout & Progress Tracking App",
         "action": "created",
         "created_at": "2026-12-02 18:58:36"
+      },
+      {
+        "id": 20,
+        "entity": "media",
+        "entity_id": 26,
+        "title": "Screenshot_20261128-133522.png",
+        "action": "uploaded",
+        "created_at": "2026-12-02 19:06:58"
       }
     ]
   }
