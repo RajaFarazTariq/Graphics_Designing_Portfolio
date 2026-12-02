@@ -1276,6 +1276,31 @@
         "sort_order": 13,
         "created_at": "2026-12-02 18:58:36",
         "updated_at": "2026-12-02 18:58:36"
+      },
+      {
+        "id": 15,
+        "title": "Flight Tracker — Live Flight & Airport Tracking App",
+        "slug": "flight-tracker-live-flight-airport-tracking-app",
+        "short_description": "Solo UI/UX design for a flight tracking app: live map, flight, tail-number and airport search, detailed flight info, weather and favourites.",
+        "full_description": "Flight Tracker is a mobile app for following flights in real time: live positions on a map, airport arrivals and departures, and full details for any flight or aircraft. I designed the complete app on my own in Figma during my internship at Grape Technologies, covering 18 screens. The design includes a splash screen, a 3-step onboarding and a language picker, a home screen that puts the two main actions (tracking a flight and searching by flight number) first with tail number, airline and airport search as extra features, a live map with the flight's route, detailed departure and arrival information, aircraft details by tail number, airport arrival and departure lists, a weather screen with hourly and 7-day forecasts, a favourites list and a premium plan screen. I used a clean white layout with strong cobalt-blue cards so flight information is easy to scan, yellow plane and map-pin icons to show each route at a glance, and real airport and aviation photography to give every search screen a sense of place.",
+        "category_id": 5,
+        "client": "Grape Technologies (PVT.) LTD.",
+        "project_date": "2026-11",
+        "project_url": "",
+        "github_url": "",
+        "behance_url": "",
+        "dribbble_url": "",
+        "tags": "[\"Mobile App\",\"UI/UX\",\"End-to-End Design\",\"Flight Tracking\",\"Travel App\"]",
+        "tools": "[\"Figma\"]",
+        "thumbnail_media_id": 26,
+        "main_media_id": 26,
+        "featured_media_id": 27,
+        "image_alt": "Flight Tracker app splash screen with a radar plane logo over the globe, next to the premium plan screen",
+        "is_featured": 0,
+        "status": "published",
+        "sort_order": 14,
+        "created_at": "2026-12-02 19:12:54",
+        "updated_at": "2026-12-02 19:12:54"
       }
     ],
     "project_images": [
@@ -1404,6 +1429,55 @@
         "media_id": 25,
         "caption": "",
         "sort_order": 0
+      },
+      {
+        "id": 34,
+        "project_id": 15,
+        "media_id": 28,
+        "caption": "",
+        "sort_order": 0
+      },
+      {
+        "id": 35,
+        "project_id": 15,
+        "media_id": 29,
+        "caption": "",
+        "sort_order": 1
+      },
+      {
+        "id": 36,
+        "project_id": 15,
+        "media_id": 30,
+        "caption": "",
+        "sort_order": 2
+      },
+      {
+        "id": 37,
+        "project_id": 15,
+        "media_id": 31,
+        "caption": "",
+        "sort_order": 3
+      },
+      {
+        "id": 38,
+        "project_id": 15,
+        "media_id": 32,
+        "caption": "",
+        "sort_order": 4
+      },
+      {
+        "id": 39,
+        "project_id": 15,
+        "media_id": 33,
+        "caption": "",
+        "sort_order": 5
+      },
+      {
+        "id": 40,
+        "project_id": 15,
+        "media_id": 34,
+        "caption": "",
+        "sort_order": 6
       }
     ],
     "process_steps": [
@@ -1858,6 +1932,14 @@
         "title": "Screenshot_20261128-133804.png",
         "action": "uploaded",
         "created_at": "2026-12-02 19:11:38"
+      },
+      {
+        "id": 29,
+        "entity": "projects",
+        "entity_id": 15,
+        "title": "Flight Tracker — Live Flight & Airport Tracking App",
+        "action": "created",
+        "created_at": "2026-12-02 19:12:54"
       }
     ]
   }
