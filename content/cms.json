@@ -1070,7 +1070,7 @@
         "status": "draft",
         "sort_order": 12,
         "created_at": "2026-12-02 17:04:38",
-        "updated_at": "2026-12-02 17:04:38"
+        "updated_at": "2026-12-02 17:05:54"
       }
     ],
     "project_images": [
@@ -1159,35 +1159,35 @@
         "sort_order": 0
       },
       {
-        "id": 13,
+        "id": 18,
         "project_id": 13,
         "media_id": 18,
         "caption": "",
         "sort_order": 0
       },
       {
-        "id": 14,
+        "id": 19,
         "project_id": 13,
         "media_id": 19,
         "caption": "",
         "sort_order": 1
       },
       {
-        "id": 15,
+        "id": 20,
         "project_id": 13,
         "media_id": 20,
         "caption": "",
         "sort_order": 2
       },
       {
-        "id": 16,
+        "id": 21,
         "project_id": 13,
         "media_id": 21,
         "caption": "",
         "sort_order": 3
       },
       {
-        "id": 17,
+        "id": 22,
         "project_id": 13,
         "media_id": 22,
         "caption": "",
@@ -1518,6 +1518,14 @@
         "title": "Max Zoom: Zoom Camera & AI Photo Enhancer App",
         "action": "created",
         "created_at": "2026-12-02 17:04:38"
+      },
+      {
+        "id": 13,
+        "entity": "projects",
+        "entity_id": 13,
+        "title": "Max Zoom: Zoom Camera & AI Photo Enhancer App",
+        "action": "updated",
+        "created_at": "2026-12-02 17:05:54"
       }
     ]
   }
