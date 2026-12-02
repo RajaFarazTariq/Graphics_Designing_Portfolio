@@ -302,7 +302,88 @@ window.scrollTo(0, 0);
     const modalDesc = $('#modalDesc', projectModal);
     const modalTools = $('#modalTools', projectModal);
     const modalClose = $('.project-modal__close', projectModal);
+    const modalMedia = $('.project-modal__media', projectModal);
     let lastFocused = null;
+
+    // CMS: projects with several images get arrows, thumbnails, a counter, swipe and ←/→ keys.
+    let galleryEls = null;
+    let gallerySrcs = [];
+    let galleryIndex = 0;
+    let galleryAlt = '';
+
+    function buildGalleryEls() {
+      const navButton = (dir, label, points) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = `project-modal__nav project-modal__nav--${dir}`;
+        b.setAttribute('aria-label', label);
+        b.innerHTML = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="${points}"/></svg>`;
+        return b;
+      };
+      const prev = navButton('prev', 'Previous image', '15 18 9 12 15 6');
+      const next = navButton('next', 'Next image', '9 18 15 12 9 6');
+      const counter = document.createElement('span');
+      counter.className = 'project-modal__count';
+      counter.setAttribute('aria-live', 'polite');
+      const thumbs = document.createElement('div');
+      thumbs.className = 'project-modal__thumbs';
+      prev.addEventListener('click', () => showGalleryImage(galleryIndex - 1));
+      next.addEventListener('click', () => showGalleryImage(galleryIndex + 1));
+
+      let touchX = null;
+      modalImage.addEventListener('touchstart', (e) => { touchX = e.touches[0].clientX; }, { passive: true });
+      modalImage.addEventListener('touchend', (e) => {
+        if (touchX === null || !gallerySrcs.length) return;
+        const dx = e.changedTouches[0].clientX - touchX;
+        touchX = null;
+        if (Math.abs(dx) > 40) showGalleryImage(galleryIndex + (dx < 0 ? 1 : -1));
+      }, { passive: true });
+
+      modalMedia.append(prev, next, counter, thumbs);
+      return { counter, thumbs };
+    }
+
+    function showGalleryImage(i) {
+      const n = gallerySrcs.length;
+      if (!n) return;
+      galleryIndex = (i + n) % n;
+      modalImage.src = gallerySrcs[galleryIndex];
+      modalImage.alt = `${galleryAlt} (image ${galleryIndex + 1} of ${n})`;
+      galleryEls.counter.textContent = `${galleryIndex + 1} / ${n}`;
+      Array.from(galleryEls.thumbs.children).forEach((t, k) => {
+        t.classList.toggle('is-active', k === galleryIndex);
+        t.setAttribute('aria-current', k === galleryIndex ? 'true' : 'false');
+      });
+      const active = galleryEls.thumbs.children[galleryIndex];
+      if (active) {
+        galleryEls.thumbs.scrollTo({ left: active.offsetLeft - (galleryEls.thumbs.clientWidth - active.offsetWidth) / 2, behavior: 'smooth' });
+      }
+    }
+
+    function setupGallery(projectEl, alt) {
+      let list = [];
+      try { list = JSON.parse(projectEl.dataset.gallery || '[]'); } catch (_) { list = []; }
+      gallerySrcs = Array.isArray(list) && list.length > 1 ? list : [];
+      modalMedia.classList.toggle('has-gallery', gallerySrcs.length > 0);
+      if (!gallerySrcs.length) return;
+      if (!galleryEls) galleryEls = buildGalleryEls();
+      galleryAlt = alt;
+      galleryEls.thumbs.innerHTML = '';
+      gallerySrcs.forEach((src, k) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'project-modal__thumb';
+        b.setAttribute('aria-label', `Show image ${k + 1} of ${gallerySrcs.length}`);
+        const t = document.createElement('img');
+        t.src = src;
+        t.alt = '';
+        t.loading = 'lazy';
+        b.appendChild(t);
+        b.addEventListener('click', () => showGalleryImage(k));
+        galleryEls.thumbs.appendChild(b);
+      });
+      showGalleryImage(0);
+    }
 
     function openProjectModal(projectEl) {
       if (!projectEl) return;
@@ -317,6 +398,7 @@ window.scrollTo(0, 0);
         modalImage.src = projectEl.dataset.fullImage || img.src;
         modalImage.alt = img.alt || '';
       }
+      setupGallery(projectEl, img ? img.alt || '' : '');
       modalTitle.textContent = titleEl ? titleEl.textContent : '';
       modalDesc.textContent = projectEl.dataset.fullDesc || (descEl ? descEl.textContent : '');
       modalTools.textContent = toolsEl ? toolsEl.textContent : '';
@@ -363,6 +445,10 @@ window.scrollTo(0, 0);
     });
 
     document.addEventListener('keydown', (e) => {
+      if (projectModal.classList.contains('is-open') && gallerySrcs.length && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) {
+        e.preventDefault();
+        showGalleryImage(galleryIndex + (e.key === 'ArrowRight' ? 1 : -1));
+      }
       if (e.key === 'Escape' && projectModal.classList.contains('is-open')) {
         closeProjectModal();
       }

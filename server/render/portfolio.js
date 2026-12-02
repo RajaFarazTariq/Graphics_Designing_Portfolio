@@ -236,7 +236,11 @@ ${c.projects.map(pr => {
     const img = pr.thumbnail_url || pr.main_url || pr.featured_url || '';
     const big = pr.main_url && pr.main_url !== img ? ` data-full-image="${attr(pr.main_url)}"` : '';
     const full = pr.full_description && pr.full_description !== pr.short_description ? ` data-full-desc="${attr(pr.full_description)}"` : '';
-    return `        <article class="project reveal" data-category="${attr(pr.category_slug || '')}"${big}${full} data-cursor="text">
+    // Every distinct image of the project, in display order. Only added when there is more than
+    // one, so single-image projects keep the exact original markup.
+    const shots = [...new Set([pr.thumbnail_url, pr.main_url, ...pr.gallery.map(g => g.url), pr.featured_url].filter(Boolean))];
+    const gallery = shots.length > 1 ? ` data-gallery="${attr(JSON.stringify(shots))}"` : '';
+    return `        <article class="project reveal" data-category="${attr(pr.category_slug || '')}"${big}${full}${gallery} data-cursor="text">
           <div class="project__image">
             <img src="${attr(img)}" alt="${attr(pr.image_alt || pr.title)}" loading="lazy">
             <span class="project__view">View Project →</span>
