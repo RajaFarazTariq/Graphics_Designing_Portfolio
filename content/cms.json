@@ -901,7 +901,7 @@
         "name": "Figma",
         "category": "Design Software",
         "description": "UI exploration, brand decks, collaborative design systems.",
-        "proficiency": 88,
+        "proficiency": 90,
         "icon_text": "Fg",
         "icon_bg": "linear-gradient(135deg,#1ABCFE,#0ACF83 40%,#F24E1E 70%,#A259FF)",
         "icon_shadow": "rgba(242, 78, 30, 0.55)",
@@ -910,7 +910,7 @@
         "status": "published",
         "sort_order": 2,
         "created_at": "2026-09-24 22:23:07",
-        "updated_at": "2026-09-24 22:23:07"
+        "updated_at": "2026-12-02 19:35:07"
       },
       {
         "id": 4,
@@ -2121,6 +2121,14 @@
         "title": "16 items",
         "action": "reordered",
         "created_at": "2026-12-02 19:34:30"
+      },
+      {
+        "id": 43,
+        "entity": "skills",
+        "entity_id": 3,
+        "title": "Figma",
+        "action": "updated",
+        "created_at": "2026-12-02 19:35:07"
       }
     ]
   }
