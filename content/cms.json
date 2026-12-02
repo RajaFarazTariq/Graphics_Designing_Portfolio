@@ -1116,6 +1116,31 @@
         "sort_order": 12,
         "created_at": "2026-12-02 17:04:38",
         "updated_at": "2026-12-02 17:06:22"
+      },
+      {
+        "id": 14,
+        "title": "Fitness Trainer — Workout & Progress Tracking App",
+        "slug": "fitness-trainer-workout-progress-tracking-app",
+        "short_description": "Solo UI/UX design for a fitness app: daily workout dashboard, workout categories, guided exercise videos and progress tracking.",
+        "full_description": "Fitness Trainer is a mobile workout app that helps people choose a workout, follow guided exercises and track their progress. I designed the complete app on my own in Figma during my internship at Grape Technologies. The design covers a splash screen, a home dashboard showing the day's calories, workout time and steps with a featured workout, a categories screen with filters for Strength, Cardio, Yoga, HIIT, Abs and Stretching, a workout screen with a video preview and exercise list, and a progress screen with a goal ring, a weekly activity chart and a streak counter. I used a clean white layout with black headers and navigation, a fresh mint-green accent for highlights and active states, and large real-workout photography to keep every screen energetic and easy to scan. A four-tab bottom navigation for Home, Progress, Nutrition and Profile keeps the main sections one tap away.",
+        "category_id": 5,
+        "client": "Grape Technologies (PVT.) LTD.",
+        "project_date": "2026-10",
+        "project_url": "",
+        "github_url": "",
+        "behance_url": "",
+        "dribbble_url": "",
+        "tags": "[\"Mobile Apps\",\"UI/UX\"]",
+        "tools": "[\"Figma\"]",
+        "thumbnail_media_id": 23,
+        "main_media_id": 23,
+        "featured_media_id": 24,
+        "image_alt": "",
+        "is_featured": 0,
+        "status": "published",
+        "sort_order": 13,
+        "created_at": "2026-12-02 18:58:36",
+        "updated_at": "2026-12-02 18:58:36"
       }
     ],
     "project_images": [
@@ -1237,6 +1262,13 @@
         "media_id": 22,
         "caption": "",
         "sort_order": 4
+      },
+      {
+        "id": 33,
+        "project_id": 14,
+        "media_id": 25,
+        "caption": "",
+        "sort_order": 0
       }
     ],
     "process_steps": [
@@ -1611,6 +1643,14 @@
         "title": "Screenshot_20261128-130931.png",
         "action": "uploaded",
         "created_at": "2026-12-02 18:57:50"
+      },
+      {
+        "id": 19,
+        "entity": "projects",
+        "entity_id": 14,
+        "title": "Fitness Trainer — Workout & Progress Tracking App",
+        "action": "created",
+        "created_at": "2026-12-02 18:58:36"
       }
     ]
   }
