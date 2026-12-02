@@ -1046,6 +1046,31 @@
         "sort_order": 11,
         "created_at": "2026-09-24 22:23:07",
         "updated_at": "2026-09-24 22:23:07"
+      },
+      {
+        "id": 13,
+        "title": "Max Zoom: Zoom Camera & AI Photo Enhancer App",
+        "slug": "max-zoom-zoom-camera-ai-photo-enhancer-app",
+        "short_description": "UI/UX design for an Android zoom camera and AI photo enhancer app: onboarding, camera, AI tools and the premium upgrade.",
+        "full_description": "Max Zoom is an Android camera app that zooms far past the normal camera limit, enhances blurry photos with AI and removes backgrounds in one tap. I designed its interface in Figma during my internship at Grape Technologies, covering the full journey from first launch to the premium upgrade.\n\nWhat I designed\n\nSplash screen and a 3-step onboarding introducing the core features: zoom, enhance and background removal\nCamera in photo and video modes: zoom presets from 0.5x to 50x plus a zoom slider, flash, timer, format picker, video quality and frame rate settings, and live filters\nEnhance Photo and Remove Background flows: upload, preview, then process\nTwo premium screens: a Basic vs Premium feature comparison and a focused enhancement offer with a free trial\nSettings, a 12-language picker and a photo-access permission prompt\nDesign approach\n\nA dark theme so photos and the camera preview stand out, with one purple accent for every main action\nA gold crown marks every Premium feature the same way throughout the app\nBefore/after sliders in onboarding show the result instead of describing it\nEvery core feature works for free with ads, and the upgrade option sits right next to the action.",
+        "category_id": 5,
+        "client": "Grape Technologies (PVT.) LTD.",
+        "project_date": "2026-11",
+        "project_url": "",
+        "github_url": "",
+        "behance_url": "",
+        "dribbble_url": "",
+        "tags": "[\"Mobile Apps UI/UX\"]",
+        "tools": "[\"Figma\"]",
+        "thumbnail_media_id": 15,
+        "main_media_id": 16,
+        "featured_media_id": 17,
+        "image_alt": "Max Zoom app splash screen and onboarding screen showing a phone zooming in on the moon",
+        "is_featured": 0,
+        "status": "draft",
+        "sort_order": 12,
+        "created_at": "2026-12-02 17:04:38",
+        "updated_at": "2026-12-02 17:04:38"
       }
     ],
     "project_images": [
@@ -1132,6 +1157,41 @@
         "media_id": 12,
         "caption": "",
         "sort_order": 0
+      },
+      {
+        "id": 13,
+        "project_id": 13,
+        "media_id": 18,
+        "caption": "",
+        "sort_order": 0
+      },
+      {
+        "id": 14,
+        "project_id": 13,
+        "media_id": 19,
+        "caption": "",
+        "sort_order": 1
+      },
+      {
+        "id": 15,
+        "project_id": 13,
+        "media_id": 20,
+        "caption": "",
+        "sort_order": 2
+      },
+      {
+        "id": 16,
+        "project_id": 13,
+        "media_id": 21,
+        "caption": "",
+        "sort_order": 3
+      },
+      {
+        "id": 17,
+        "project_id": 13,
+        "media_id": 22,
+        "caption": "",
+        "sort_order": 4
       }
     ],
     "process_steps": [
@@ -1450,6 +1510,14 @@
         "title": "Screenshot_20261128-042118.png",
         "action": "uploaded",
         "created_at": "2026-12-02 17:02:14"
+      },
+      {
+        "id": 12,
+        "entity": "projects",
+        "entity_id": 13,
+        "title": "Max Zoom: Zoom Camera & AI Photo Enhancer App",
+        "action": "created",
+        "created_at": "2026-12-02 17:04:38"
       }
     ]
   }
