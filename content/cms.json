@@ -437,6 +437,21 @@
         "is_original": 0,
         "created_at": "2026-12-02 19:11:16",
         "updated_at": "2026-12-02 19:11:16"
+      },
+      {
+        "id": 30,
+        "url": "uploads/screenshot-20261128-133622-0577785d25.png",
+        "original_name": "Screenshot_20261128-133622.png",
+        "mime_type": "image/png",
+        "kind": "image",
+        "size": 145862,
+        "width": 710,
+        "height": 749,
+        "hash": "0577785d2544155ec231d7ce360f7014a73304a079b9e2a72e5b6a9c1cfa768a",
+        "alt_text": "",
+        "is_original": 0,
+        "created_at": "2026-12-02 19:11:20",
+        "updated_at": "2026-12-02 19:11:20"
       }
     ],
     "profile": [
@@ -1743,6 +1758,14 @@
         "title": "Screenshot_20261128-133608.png",
         "action": "uploaded",
         "created_at": "2026-12-02 19:11:16"
+      },
+      {
+        "id": 24,
+        "entity": "media",
+        "entity_id": 30,
+        "title": "Screenshot_20261128-133622.png",
+        "action": "uploaded",
+        "created_at": "2026-12-02 19:11:20"
       }
     ]
   }
