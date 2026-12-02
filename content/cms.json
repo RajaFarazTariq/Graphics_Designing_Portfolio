@@ -332,6 +332,21 @@
         "is_original": 0,
         "created_at": "2026-12-02 17:02:14",
         "updated_at": "2026-12-02 17:02:14"
+      },
+      {
+        "id": 23,
+        "url": "uploads/screenshot-20261128-130848-96e0a8fbe4.png",
+        "original_name": "Screenshot_20261128-130848.png",
+        "mime_type": "image/png",
+        "kind": "image",
+        "size": 464503,
+        "width": 682,
+        "height": 710,
+        "hash": "96e0a8fbe461924d854e7009a1074bc57e0f1f45ad1fee89f1d47811b57212a4",
+        "alt_text": "",
+        "is_original": 0,
+        "created_at": "2026-12-02 18:57:08",
+        "updated_at": "2026-12-02 18:57:08"
       }
     ],
     "profile": [
@@ -1542,6 +1557,14 @@
         "title": "Max Zoom: Zoom Camera & AI Photo Enhancer App",
         "action": "updated",
         "created_at": "2026-12-02 17:06:22"
+      },
+      {
+        "id": 16,
+        "entity": "media",
+        "entity_id": 23,
+        "title": "Screenshot_20261128-130848.png",
+        "action": "uploaded",
+        "created_at": "2026-12-02 18:57:08"
       }
     ]
   }
